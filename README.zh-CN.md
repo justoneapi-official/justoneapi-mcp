@@ -2,6 +2,11 @@
 
 简体中文 | [English](README.md)
 
+> [!NOTE]
+> JustOneAPI MCP 已迁回
+> [justoneapi/justoneapi-mcp](https://github.com/justoneapi/justoneapi-mcp)。
+> 请在新地址查看最新源码，并[提交新问题](https://github.com/justoneapi/justoneapi-mcp/issues)。
+
 在 ChatGPT、Codex、Cursor、Hermes Agent 等 MCP 客户端中使用 JustOneAPI。
 
 JustOneAPI MCP 可以帮助你的 AI 助手查找合适的 JustOneAPI 接口、查看接口需要的参数，并在完成

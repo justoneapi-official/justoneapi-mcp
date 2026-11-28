@@ -2,6 +2,11 @@
 
 [简体中文](README.zh-CN.md) | English
 
+> [!NOTE]
+> JustOneAPI MCP is now maintained at
+> [justoneapi/justoneapi-mcp](https://github.com/justoneapi/justoneapi-mcp).
+> Find the current source and [report new issues](https://github.com/justoneapi/justoneapi-mcp/issues) there.
+
 Use JustOneAPI in MCP clients such as ChatGPT, Codex, Cursor, Hermes Agent, and
 other AI assistant tools.
 
